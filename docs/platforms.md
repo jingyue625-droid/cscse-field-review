@@ -2,7 +2,7 @@
 
 官方文档核验日期：**2026-11-27**。本项目使用同一套标准技能文件，不需要额外安装 Python、Node.js 或 MCP 服务。文件读取、联网核验和 Word/PDF 生成使用所在平台已有能力；安装技能本身不会赋予这些权限。
 
-仓库：[jingyue625-droid/cscse-field-review](https://github.com/jingyue625-droid/cscse-field-review)。技能源目录为 `skills/cscse-field-review/`；独立安装包为仓库中的 `dist/cscse-field-review-v0.1.0.zip`。下载该文件时使用 GitHub 文件页面的下载按钮。GitHub 的“Download ZIP”下载的是整个仓库，不能直接当作单个技能包上传。
+仓库：[jingyue625-droid/cscse-field-review](https://github.com/jingyue625-droid/cscse-field-review)。技能源目录为 `skills/cscse-field-review/`；独立安装包为仓库中的 `dist/cscse-field-review-v0.1.1.zip`。下载该文件时使用 GitHub 文件页面的下载按钮。GitHub 的“Download ZIP”下载的是整个仓库，不能直接当作单个技能包上传。
 
 ## 兼容性记录
 
