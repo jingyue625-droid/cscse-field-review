@@ -1,0 +1,4 @@
+interface:
+  display_name: "留服专业领域材料助手"
+  short_description: "面向本科、硕士、博士的留服专业领域复核与补充材料整理助手"
+  default_prompt: "请使用 $cscse-field-review 整理我提供的学历材料，并准备专业领域申请所需的说明和证据。"
